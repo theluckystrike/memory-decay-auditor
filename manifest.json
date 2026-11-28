@@ -1,0 +1,11 @@
+{
+	"id": "memory-decay-auditor",
+	"name": "Memory Decay Auditor",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Audit vault memory frontmatter for expired, stale, superseded, and unverified notes with one-click verification.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike",
+	"isDesktopOnly": false
+}

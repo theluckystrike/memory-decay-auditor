@@ -1,0 +1,62 @@
+[
+	{
+		"feature": "review-modal",
+		"caption": "Memory decay review modal listing expired, superseded, stale, and unverified notes with decay scores and one-click verification.",
+		"note": "Memory/Canary Deploy Runbook.md",
+		"commands": ["memory-decay-auditor:open-memory-decay-review"],
+		"wait": 1200,
+		"after": "document.querySelectorAll('.modal-close-button').forEach((b) => b.click()); true"
+	},
+	{
+		"feature": "verified-note",
+		"caption": "Canary Deploy Runbook after one-click atomic verification updating last_verified while preserving YAML comments.",
+		"note": "Memory/Canary Deploy Runbook.md",
+		"eval": "document.querySelectorAll('.modal-close-button').forEach((b) => b.click()); true",
+		"commands": ["memory-decay-auditor:mark-active-note-verified-today"],
+		"wait": 1000
+	},
+	{
+		"feature": "settings-tab",
+		"caption": "Memory Decay Auditor settings tab with scope, per-type TTL sliders, Pro archive and report paths, and NoteMods Pro card.",
+		"note": "Memory/Auth Token Signing.md",
+		"eval": "document.querySelectorAll('.modal-close-button').forEach((b) => b.click()); app.setting.open(); app.setting.openTabById('memory-decay-auditor'); true",
+		"wait": 1000,
+		"after": "app.setting.close(); true"
+	},
+	{
+		"feature": "what-pro-adds",
+		"caption": "What pro adds modal running a live interactive demo of local contradiction detection on sample memory notes.",
+		"note": "Memory/Auth Token Signing.md",
+		"eval": "document.querySelectorAll('.modal-close-button').forEach((b) => b.click()); setTimeout(() => { document.querySelectorAll('.modal.pf-whatpro .pf-whatpro-feature button')[1]?.click(); }, 350); true",
+		"commands": ["memory-decay-auditor:what-pro-adds"],
+		"wait": 1200,
+		"after": "document.querySelectorAll('.modal-close-button').forEach((b) => b.click()); true"
+	},
+	{
+		"feature": "workflow",
+		"caption": "Workflow opening Memory decay review, filtering stale notes, and verifying a runbook in one click.",
+		"frames": [
+			{
+				"note": "Memory/Canary Deploy Runbook.md",
+				"eval": "document.querySelectorAll('.modal-close-button').forEach((b) => b.click()); true",
+				"hold": 900
+			},
+			{
+				"note": "Memory/Canary Deploy Runbook.md",
+				"commands": ["memory-decay-auditor:open-memory-decay-review"],
+				"hold": 1200
+			},
+			{
+				"note": "Memory/Canary Deploy Runbook.md",
+				"eval": "const sel = document.querySelector('.modal.mda-modal .mda-status-select'); if (sel) { sel.value = 'all'; sel.dispatchEvent(new Event('change', { bubbles: true })); } true",
+				"hold": 1200
+			},
+			{
+				"note": "Memory/Canary Deploy Runbook.md",
+				"eval": "document.querySelectorAll('.modal-close-button').forEach((b) => b.click()); true",
+				"commands": ["memory-decay-auditor:mark-active-note-verified-today"],
+				"hold": 1200
+			}
+		]
+	}
+]

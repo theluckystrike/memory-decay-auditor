@@ -1,0 +1,240 @@
+.modal.mda-modal {
+	width: min(860px, 92vw);
+}
+
+.mda-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--size-4-2);
+	margin-bottom: var(--size-4-3);
+}
+
+.mda-header h2 {
+	margin: 0;
+}
+
+.mda-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+	gap: var(--size-4-2);
+	margin-bottom: var(--size-4-3);
+}
+
+.mda-stat {
+	padding: var(--size-4-2);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	background: var(--background-secondary);
+	text-align: center;
+}
+
+.mda-stat-value {
+	font-size: var(--font-ui-large);
+	font-weight: var(--font-semibold);
+}
+
+.mda-stat-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.mda-controls {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--size-4-2);
+	margin-bottom: var(--size-4-3);
+}
+
+.mda-tabs,
+.mda-filters,
+.mda-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-2);
+}
+
+.mda-tab.is-active {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+.mda-list {
+	max-height: 360px;
+	overflow-y: auto;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	margin-bottom: var(--size-4-3);
+}
+
+.mda-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--size-4-3);
+	padding: var(--size-4-2) var(--size-4-3);
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.mda-row:last-child {
+	border-bottom: none;
+}
+
+.mda-row-info {
+	min-width: 0;
+	flex: 1;
+}
+
+.mda-row-title-line {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--size-4-1);
+	margin-bottom: 2px;
+}
+
+.mda-note-link {
+	font-weight: var(--font-semibold);
+	text-decoration: none;
+}
+
+.mda-row-path,
+.mda-row-reason,
+.mda-empty,
+.mda-loading {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.mda-empty,
+.mda-loading {
+	padding: var(--size-4-4);
+	text-align: center;
+}
+
+.mda-badge {
+	display: inline-block;
+	padding: 1px 6px;
+	border-radius: var(--radius-s);
+	font-size: var(--font-ui-smaller);
+	background: var(--background-modifier-hover);
+}
+
+.mda-badge-expired,
+.mda-badge-high {
+	color: var(--text-error);
+}
+
+.mda-badge-stale,
+.mda-badge-unverified,
+.mda-badge-medium {
+	color: var(--text-warning);
+}
+
+.mda-badge-healthy {
+	color: var(--text-success);
+}
+
+.mda-actions {
+	margin-bottom: var(--size-4-3);
+}
+
+.pf-pro-value-host {
+	width: 100%;
+}
+
+.pf-pro-value-card {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--size-4-3);
+	padding: var(--size-4-3);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	background: var(--background-secondary);
+	width: 100%;
+}
+
+.pf-pro-value-title {
+	display: block;
+	margin-bottom: 4px;
+}
+
+.pf-pro-value-detail {
+	margin: 0;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.pf-pro-value-actions {
+	display: flex;
+	gap: var(--size-4-2);
+}
+
+.modal.pf-whatpro {
+	width: min(720px, 92vw);
+}
+
+.pf-whatpro-status {
+	color: var(--text-muted);
+	margin-bottom: var(--size-4-3);
+}
+
+.pf-whatpro-list {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4-2);
+	margin-bottom: var(--size-4-3);
+}
+
+.pf-whatpro-feature {
+	padding: var(--size-4-2) var(--size-4-3);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	background: var(--background-secondary);
+}
+
+.pf-whatpro-feature-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--size-4-2);
+}
+
+.pf-whatpro-demo-head {
+	margin: var(--size-4-2) 0 var(--size-4-1);
+	font-size: var(--font-ui-smaller);
+	font-weight: var(--font-semibold);
+}
+
+.pf-whatpro-demo-pre {
+	margin: 0;
+	padding: var(--size-4-2);
+	border-radius: var(--radius-s);
+	background: var(--background-primary);
+	overflow-x: auto;
+	font-size: var(--font-ui-smaller);
+	white-space: pre-wrap;
+}
+
+.pf-whatpro-footer {
+	display: flex;
+	gap: var(--size-4-2);
+	justify-content: flex-end;
+}
+
+.pf-pro-notice-actions {
+	margin-top: 4px;
+	font-size: var(--font-ui-smaller);
+}
+
+.mda-ttl-value {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	min-width: 36px;
+	text-align: right;
+	margin-right: var(--size-4-2);
+}
