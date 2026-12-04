@@ -157,7 +157,7 @@ export class WhatProAddsModal extends Modal {
 			const footer = contentEl.createDiv({ cls: 'pf-whatpro-footer' });
 			const buyBtn = footer.createEl('button', {
 				cls: 'mod-cta',
-				text: 'Sponsor $15 once',
+				text: 'Sponsor $29 once',
 			});
 			buyBtn.addEventListener('click', () => {
 				window.open(buildProGoUrl(this.config.pluginId, 'what-pro'));
